@@ -1,0 +1,21 @@
+# Allowlist: only source, assets and docs are published.
+/*
+!/.gitignore
+!/.vscodeignore
+!/README.md
+!/LICENSE
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/src/
+!/media/
+!/docs/
+!/.vscode/
+
+# Local editor settings can hold the Gemini API key: never publish.
+/.vscode/settings.json
+
+node_modules/
+out/
+*.vsix
+.env*

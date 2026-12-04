@@ -1,0 +1,117 @@
+{
+  "name": "codementor-learning-assistant",
+  "displayName": "CodeMentor - Socratic AI Tutor",
+  "description": "Learnability-Focused AI Programming Mentor with Desirable Friction",
+  "version": "0.0.3",
+  "publisher": "CodeMentorAI",
+  "author": "Miftahul Islam Tashfin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tashfinn/CodeMentor"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Education",
+    "Machine Learning"
+  ],
+  "icon": "media/Logo.png",
+  "activationEvents": [
+    "onView:codementor.sidebarView",
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "codementor-sidebar",
+          "title": "CodeMentor",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "codementor-sidebar": [
+        {
+          "type": "webview",
+          "id": "codementor.sidebarView",
+          "name": "CodeMentor AI",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "codementor.explainCode",
+        "title": "CodeMentor: Explain Line-by-Line"
+      },
+      {
+        "command": "codementor.predictOutput",
+        "title": "CodeMentor: 🔮 Predict Output Before Run"
+      },
+      {
+        "command": "codementor.debugHelper",
+        "title": "CodeMentor: 🐛 Socratic Bug Hunter"
+      },
+      {
+        "command": "codementor.toggleEnabled",
+        "title": "CodeMentor: Toggle Active / Paused"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "codementor.explainCode",
+          "when": "editorHasSelection",
+          "group": "codementor@1"
+        },
+        {
+          "command": "codementor.predictOutput",
+          "group": "codementor@2"
+        },
+        {
+          "command": "codementor.debugHelper",
+          "group": "codementor@3"
+        },
+        {
+          "command": "codementor.toggleEnabled",
+          "group": "codementor@4"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "CodeMentor",
+      "properties": {
+        "codementor.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable or disable CodeMentor active code interception and desirable friction"
+        },
+        "codementor.geminiApiKey": {
+          "type": "string",
+          "default": "",
+          "description": "API Key for Google Gemini API"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts"
+  },
+  "devDependencies": {
+    "@types/node": "18.x",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.1.3"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "marked": "^18.0.10"
+  }
+}

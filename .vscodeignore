@@ -1,0 +1,11 @@
+.vscode/**
+src/**
+tsconfig.json
+*.pdf
+*.xlsx
+*.html
+*.png
+!media/**
+project_context.md
+Presentation_Prompt_and_Project_Details.txt
+

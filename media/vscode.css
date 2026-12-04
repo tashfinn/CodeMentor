@@ -1,0 +1,30 @@
+/* Basic styles for VS Code UI elements */
+a {
+    color: var(--vscode-textLink-foreground);
+}
+a:hover {
+    color: var(--vscode-textLink-activeForeground);
+}
+button {
+    background-color: var(--vscode-button-background);
+    color: var(--vscode-button-foreground);
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 2px;
+}
+button:hover {
+    background-color: var(--vscode-button-hoverBackground);
+}
+input, textarea {
+    background-color: var(--vscode-input-background);
+    color: var(--vscode-input-foreground);
+    border: 1px solid var(--vscode-input-border);
+    padding: 6px;
+    font-family: var(--vscode-font-family);
+    box-sizing: border-box;
+}
+input:focus, textarea:focus {
+    outline: 1px solid var(--vscode-focusBorder);
+    outline-offset: -1px;
+}
