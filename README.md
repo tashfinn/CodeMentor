@@ -3,7 +3,7 @@
 
 👨‍💻 **Author & Lead Developer:** [Miftahul Islam Tashfin](https://github.com/tashfinn)  
 🎓 Built as a Human-Computer Interaction team project at East West University  
-![Version](https://img.shields.io/badge/version-0.0.3-blue.svg)
+![Version](https://img.shields.io/badge/version-0.0.4-blue.svg)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code%20Extension-007ACC?logo=visualstudiocode&logoColor=white)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
